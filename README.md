@@ -27,7 +27,7 @@ La grille est découpée en **zones** (les traits épais). Il faut remplir chaqu
 
 ## Fonctionnalités
 
-- 11 grilles de difficulté variable, avec aperçu avant de choisir
+- Une dizaine de grilles de difficulté variable, avec aperçu avant de choisir
 - **Vérifier** la grille (les conflits sont surlignés)
 - **Résoudre** automatiquement la grille (solveur par backtracking exécuté dans un thread pour ne pas figer l'interface)
 - Chronomètre, nouvelle partie, **sauvegarde et chargement** au format JSON
